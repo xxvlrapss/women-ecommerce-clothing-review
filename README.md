@@ -7,6 +7,9 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-red?logo=jupyter)  
 
 ---
+## ✨ Project Summary
+This project explores **23,000+ women’s clothing reviews** to uncover sentiment trends, analyze product performance, and understand customer demographics.  
+The insights are then transformed into **actionable business recommendations** for marketing, product management, and customer service optimization.  
 
 ## 📖 Context  
 This women's apparel e-commerce platform relies on **customer reviews** as a key indicator of product quality, customer satisfaction, and market preferences.  

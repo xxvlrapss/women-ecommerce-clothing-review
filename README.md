@@ -69,7 +69,8 @@ By analyzing **ratings, product performance, and customer demographics**, busine
 
 ## 📊 Example Visualizations  
 
-*(add images of rating distribution, wordcloud, or age demographics here)*  
+*Interactive (Tableau)*:
+👉 [Dashboard – Women’s E‑commerce  ](https://public.tableau.com/app/profile/dimas.prayoga7117/viz/Visualisasi_WomensE-commerceClothing/Dashboard-Women-Ecommerce)
 
 ---
 
